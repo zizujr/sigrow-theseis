@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generated_at": "2026-12-04T17:27:45+02:00",
-  "generated_at_display": "04/12/2026",
+  "generated_at": "2026-12-07T17:31:54+02:00",
+  "generated_at_display": "07/12/2026",
   "timezone": "Asia/Nicosia",
-  "source_run": "2026-12-04",
+  "source_run": "2026-12-07",
   "count": 84,
-  "count_open": 26,
-  "count_expired": 58,
+  "count_open": 10,
+  "count_expired": 74,
   "posts": [
     {
       "id": "ahk-2026-n3-bl",
@@ -18,7 +18,7 @@
       "deadline": "23/12/2026",
       "exam_status": "Pending",
       "exam_date": "",
-      "tag": "NEW",
+      "tag": "ACTIVE",
       "gazette": "ΕΕ 5911 (04/12/2026), Αρ. 2089 · eac.com.cy/job-positions/boethos-logistes/ (ανάρτηση 01/12/2026, αιτήσεις 02/12–23/12/2026 12:00)",
       "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/B01FAA8824F9C5A1C2258EC300243333/$file/5911%204%2012%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=27",
       "published": "04/12/2026",
@@ -34,7 +34,7 @@
       "deadline": "31/12/2026",
       "exam_status": "Pending",
       "exam_date": "",
-      "tag": "NEW",
+      "tag": "ACTIVE",
       "gazette": "ΕΕ 5911 (04/12/2026), Αρ. 2085 · αιτήσεις (Έντυπο Αρ. 26) μέσω vacancies@ndlgo.org.cy",
       "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/B01FAA8824F9C5A1C2258EC300243333/$file/5911%204%2012%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=21",
       "published": "04/12/2026",
@@ -50,7 +50,7 @@
       "deadline": "31/12/2026",
       "exam_status": "Pending",
       "exam_date": "",
-      "tag": "NEW",
+      "tag": "ACTIVE",
       "gazette": "ΕΕ 5911 (04/12/2026), Αρ. 2086 · αιτήσεις (Έντυπο Αρ. 26) στα γραφεία ΕΟΑ Λευκωσίας έως 12:00",
       "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/B01FAA8824F9C5A1C2258EC300243333/$file/5911%204%2012%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=23",
       "published": "04/12/2026",
@@ -66,7 +66,7 @@
       "deadline": "28/12/2026",
       "exam_status": "Pending",
       "exam_date": "",
-      "tag": "NEW",
+      "tag": "ACTIVE",
       "gazette": "ΕΕ 5911 (04/12/2026), Αρ. 2087 — αιτήσεις μόνο μέσω www.eoaa.org.cy έως 28/12/2026 12:00",
       "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/B01FAA8824F9C5A1C2258EC300243333/$file/5911%204%2012%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=25",
       "published": "04/12/2026",
@@ -121,70 +121,6 @@
       "status": "open"
     },
     {
-      "id": "lefkosia-2026-tm-arch",
-      "title": "Τεχνικός Μηχανικός – Αρχιτεκτονικής",
-      "organisation": "Δήμος Λευκωσίας",
-      "scale": "Α5(2η)-Α7-Α8(i)",
-      "category": "Άλλη",
-      "positions": "4",
-      "deadline": "Υπό επιβεβαίωση",
-      "exam_status": "Exam Confirmed — 05/12/2026",
-      "exam_date": "05/12/2026",
-      "tag": "ACTIVE",
-      "gazette": "Προκήρυξη: ΕΕ 5853 (08/05/2026), Αρ. 888 · Ανακοίνωση εξέτασης: ΕΕ 5906 (20/11/2026), Αρ. 2031 και nicosia.org.cy (20/11/2026)",
-      "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/210B63457DFD2FD3C2258EB50021066C/$file/5906%2020%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=38",
-      "published": "20/11/2026",
-      "status": "open"
-    },
-    {
-      "id": "lefkosia-2026-tm-polit",
-      "title": "Τεχνικός Μηχανικός – Πολιτικής Μηχανικής",
-      "organisation": "Δήμος Λευκωσίας",
-      "scale": "Α5(2η)-Α7-Α8(i)",
-      "category": "Άλλη",
-      "positions": "10",
-      "deadline": "Υπό επιβεβαίωση",
-      "exam_status": "Exam Confirmed — 05/12/2026",
-      "exam_date": "05/12/2026",
-      "tag": "ACTIVE",
-      "gazette": "Προκήρυξη: ΕΕ 5853 (08/05/2026), Αρ. 889 · Ανακοίνωση εξέτασης: ΕΕ 5906 (20/11/2026), Αρ. 2031 και nicosia.org.cy (20/11/2026)",
-      "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/210B63457DFD2FD3C2258EB50021066C/$file/5906%2020%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=38",
-      "published": "20/11/2026",
-      "status": "open"
-    },
-    {
-      "id": "lefkosia-2026-ygeionom",
-      "title": "Υγειονομικός Λειτουργός",
-      "organisation": "Δήμος Λευκωσίας",
-      "scale": "Α8-Α10-Α11",
-      "category": "Α8–Α11",
-      "positions": "5",
-      "deadline": "Υπό επιβεβαίωση",
-      "exam_status": "Exam Confirmed — 05/12/2026",
-      "exam_date": "05/12/2026",
-      "tag": "ACTIVE",
-      "gazette": "Προκήρυξη: ΕΕ 5873 (26/06/2026), Αρ. 1190 · Ανακοίνωση εξέτασης: ΕΕ 5906 (20/11/2026), Αρ. 2031 και nicosia.org.cy (20/11/2026)",
-      "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/210B63457DFD2FD3C2258EB50021066C/$file/5906%2020%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=38",
-      "published": "20/11/2026",
-      "status": "open"
-    },
-    {
-      "id": "lefkosia-2026-frontistis",
-      "title": "Φροντιστής",
-      "organisation": "Δήμος Λευκωσίας",
-      "scale": "Α2-Α5-Α7(ii)",
-      "category": "Άλλη",
-      "positions": "4",
-      "deadline": "Υπό επιβεβαίωση",
-      "exam_status": "Exam Confirmed — 05/12/2026",
-      "exam_date": "05/12/2026",
-      "tag": "ACTIVE",
-      "gazette": "Προκήρυξη: ΕΕ 5877 (17/07/2026), Αρ. 1350 · Ανακοίνωση εξέτασης: ΕΕ 5906 (20/11/2026), Αρ. 2031 και nicosia.org.cy (20/11/2026)",
-      "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/210B63457DFD2FD3C2258EB50021066C/$file/5906%2020%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=38",
-      "published": "20/11/2026",
-      "status": "open"
-    },
-    {
       "id": "psc-2026-al-ige",
       "title": "Ανώτερος Λειτουργός Γεωργικών Ερευνών (Διατμηματικής Προαγωγής)",
       "organisation": "Ινστιτούτο Γεωργικών Ερευνών (ΕΔΥ)",
@@ -217,6 +153,86 @@
       "status": "open"
     },
     {
+      "id": "cut-2026-leit-nomika",
+      "title": "Λειτουργός Πανεπιστημίου (Νομικά Θέματα) (Πρώτου Διορισμού)",
+      "organisation": "Τεχνολογικό Πανεπιστήμιο Κύπρου",
+      "scale": "Α8-Α10-Α11 (συνδυασμένες)",
+      "category": "Α8–Α11",
+      "positions": "1",
+      "deadline": "11/12/2026",
+      "exam_status": "Pending",
+      "exam_date": "",
+      "tag": "ACTIVE",
+      "gazette": "ΕΕ 5905 (13/11/2026), Αρ. 1982 · αιτήσεις: jobs.cut.ac.cy",
+      "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/0E3293CB65B51FCAC2258EAE0022924C/$file/5905%2013%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=18",
+      "published": "13/11/2026",
+      "status": "open"
+    },
+    {
+      "id": "lefkosia-2026-tm-arch",
+      "title": "Τεχνικός Μηχανικός – Αρχιτεκτονικής",
+      "organisation": "Δήμος Λευκωσίας",
+      "scale": "Α5(2η)-Α7-Α8(i)",
+      "category": "Άλλη",
+      "positions": "4",
+      "deadline": "Υπό επιβεβαίωση",
+      "exam_status": "Exam Confirmed — 05/12/2026",
+      "exam_date": "05/12/2026",
+      "tag": "ACTIVE",
+      "gazette": "Προκήρυξη: ΕΕ 5853 (08/05/2026), Αρ. 888 · Ανακοίνωση εξέτασης: ΕΕ 5906 (20/11/2026), Αρ. 2031 και nicosia.org.cy (20/11/2026)",
+      "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/210B63457DFD2FD3C2258EB50021066C/$file/5906%2020%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=38",
+      "published": "20/11/2026",
+      "status": "expired"
+    },
+    {
+      "id": "lefkosia-2026-tm-polit",
+      "title": "Τεχνικός Μηχανικός – Πολιτικής Μηχανικής",
+      "organisation": "Δήμος Λευκωσίας",
+      "scale": "Α5(2η)-Α7-Α8(i)",
+      "category": "Άλλη",
+      "positions": "10",
+      "deadline": "Υπό επιβεβαίωση",
+      "exam_status": "Exam Confirmed — 05/12/2026",
+      "exam_date": "05/12/2026",
+      "tag": "ACTIVE",
+      "gazette": "Προκήρυξη: ΕΕ 5853 (08/05/2026), Αρ. 889 · Ανακοίνωση εξέτασης: ΕΕ 5906 (20/11/2026), Αρ. 2031 και nicosia.org.cy (20/11/2026)",
+      "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/210B63457DFD2FD3C2258EB50021066C/$file/5906%2020%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=38",
+      "published": "20/11/2026",
+      "status": "expired"
+    },
+    {
+      "id": "lefkosia-2026-ygeionom",
+      "title": "Υγειονομικός Λειτουργός",
+      "organisation": "Δήμος Λευκωσίας",
+      "scale": "Α8-Α10-Α11",
+      "category": "Α8–Α11",
+      "positions": "5",
+      "deadline": "Υπό επιβεβαίωση",
+      "exam_status": "Exam Confirmed — 05/12/2026",
+      "exam_date": "05/12/2026",
+      "tag": "ACTIVE",
+      "gazette": "Προκήρυξη: ΕΕ 5873 (26/06/2026), Αρ. 1190 · Ανακοίνωση εξέτασης: ΕΕ 5906 (20/11/2026), Αρ. 2031 και nicosia.org.cy (20/11/2026)",
+      "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/210B63457DFD2FD3C2258EB50021066C/$file/5906%2020%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=38",
+      "published": "20/11/2026",
+      "status": "expired"
+    },
+    {
+      "id": "lefkosia-2026-frontistis",
+      "title": "Φροντιστής",
+      "organisation": "Δήμος Λευκωσίας",
+      "scale": "Α2-Α5-Α7(ii)",
+      "category": "Άλλη",
+      "positions": "4",
+      "deadline": "Υπό επιβεβαίωση",
+      "exam_status": "Exam Confirmed — 05/12/2026",
+      "exam_date": "05/12/2026",
+      "tag": "ACTIVE",
+      "gazette": "Προκήρυξη: ΕΕ 5877 (17/07/2026), Αρ. 1350 · Ανακοίνωση εξέτασης: ΕΕ 5906 (20/11/2026), Αρ. 2031 και nicosia.org.cy (20/11/2026)",
+      "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/210B63457DFD2FD3C2258EB50021066C/$file/5906%2020%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=38",
+      "published": "20/11/2026",
+      "status": "expired"
+    },
+    {
       "id": "psc-2026-dir-koinov",
       "title": "Διευθυντής/ντρια Υπηρεσίας Κοινοβουλευτικών Επιτροπών (Πρώτου Διορισμού και Προαγωγής)",
       "organisation": "Βουλή των Αντιπροσώπων (ΕΔΥ)",
@@ -230,7 +246,7 @@
       "gazette": "ΕΕ 5905 (13/11/2026), Αρ. 1974",
       "link": "https://www.psc.gov.cy/psc/psc.nsf/All/35E01451C5B57D2AC2258EAE00279509/$file/%CE%94%CE%99%CE%95%CE%A5%CE%98%CE%A5%CE%9D%CE%A4%CE%97%CE%A3%20%CE%A5%CE%A0%CE%97%CE%A1%CE%95%CE%A3%CE%99%CE%91%CE%A3%20%CE%9A%CE%9F%CE%99%CE%9D%CE%9F%CE%92%CE%9F%CE%A5%CE%9B%CE%95%CE%A5%CE%A4%CE%99%CE%9A%CE%A9%CE%9D%20%CE%95%CE%A0%CE%99%CE%A4%CE%A1%CE%9F%CE%A0%CE%A9%CE%9D%20%20new.pdf?OpenElement",
       "published": "13/11/2026",
-      "status": "open"
+      "status": "expired"
     },
     {
       "id": "lim-2026-bgl-genika",
@@ -246,7 +262,7 @@
       "gazette": "ΕΕ 5905 (13/11/2026), Αρ. 1985 · αιτήσεις: hr@limassol.org.cy",
       "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/0E3293CB65B51FCAC2258EAE0022924C/$file/5905%2013%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=20",
       "published": "13/11/2026",
-      "status": "open"
+      "status": "expired"
     },
     {
       "id": "lim-2026-bgl-logist",
@@ -262,7 +278,7 @@
       "gazette": "ΕΕ 5905 (13/11/2026), Αρ. 1985 · αιτήσεις: hr@limassol.org.cy",
       "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/0E3293CB65B51FCAC2258EAE0022924C/$file/5905%2013%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=20",
       "published": "13/11/2026",
-      "status": "open"
+      "status": "expired"
     },
     {
       "id": "lim-2026-pliroforiki",
@@ -278,7 +294,7 @@
       "gazette": "ΕΕ 5905 (13/11/2026), Αρ. 1985 · αιτήσεις: hr@limassol.org.cy",
       "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/0E3293CB65B51FCAC2258EAE0022924C/$file/5905%2013%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=20",
       "published": "13/11/2026",
-      "status": "open"
+      "status": "expired"
     },
     {
       "id": "lim-2026-esel",
@@ -294,7 +310,7 @@
       "gazette": "ΕΕ 5905 (13/11/2026), Αρ. 1985 · αιτήσεις: hr@limassol.org.cy",
       "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/0E3293CB65B51FCAC2258EAE0022924C/$file/5905%2013%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=20",
       "published": "13/11/2026",
-      "status": "open"
+      "status": "expired"
     },
     {
       "id": "lim-2026-kipoi",
@@ -310,7 +326,7 @@
       "gazette": "ΕΕ 5905 (13/11/2026), Αρ. 1985 · αιτήσεις: hr@limassol.org.cy",
       "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/0E3293CB65B51FCAC2258EAE0022924C/$file/5905%2013%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=20",
       "published": "13/11/2026",
-      "status": "open"
+      "status": "expired"
     },
     {
       "id": "lim-2026-trochon",
@@ -326,7 +342,7 @@
       "gazette": "ΕΕ 5905 (13/11/2026), Αρ. 1985 · αιτήσεις: hr@limassol.org.cy",
       "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/0E3293CB65B51FCAC2258EAE0022924C/$file/5905%2013%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=20",
       "published": "13/11/2026",
-      "status": "open"
+      "status": "expired"
     },
     {
       "id": "lim-2026-ygeion",
@@ -342,7 +358,7 @@
       "gazette": "ΕΕ 5905 (13/11/2026), Αρ. 1985 · αιτήσεις: hr@limassol.org.cy",
       "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/0E3293CB65B51FCAC2258EAE0022924C/$file/5905%2013%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=20",
       "published": "13/11/2026",
-      "status": "open"
+      "status": "expired"
     },
     {
       "id": "psc-2026-presvis",
@@ -358,7 +374,7 @@
       "gazette": "ΕΕ 5905 (13/11/2026), Αρ. 1975",
       "link": "https://www.psc.gov.cy/psc/psc.nsf/All/C7B30B475660E962C2258EAE0027ED39/$file/%CE%A0%CE%A1%CE%95%CE%A3%CE%92%CE%97%CE%A3%20%CE%95%CE%9E%CE%A9%CE%A4%CE%95%CE%A1%CE%99%CE%9A%CE%95%CE%A3%20%CE%A5%CE%A0%CE%97%CE%A1%CE%95%CE%A3%CE%99%CE%95%CE%A3.26.pdf?OpenElement",
       "published": "13/11/2026",
-      "status": "open"
+      "status": "expired"
     },
     {
       "id": "eoalem-2026-em-adeiod",
@@ -374,7 +390,7 @@
       "gazette": "ΕΕ 5905 (13/11/2026), Αρ. 1979 · αιτήσεις: eoalemesos.org.cy",
       "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/0E3293CB65B51FCAC2258EAE0022924C/$file/5905%2013%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=12",
       "published": "13/11/2026",
-      "status": "open"
+      "status": "expired"
     },
     {
       "id": "eoalem-2026-tm11",
@@ -390,7 +406,7 @@
       "gazette": "ΕΕ 5905 (13/11/2026), Αρ. 1980 · αιτήσεις: eoalemesos.org.cy",
       "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/0E3293CB65B51FCAC2258EAE0022924C/$file/5905%2013%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=14",
       "published": "13/11/2026",
-      "status": "open"
+      "status": "expired"
     },
     {
       "id": "onek-2026-leit-neol",
@@ -406,23 +422,7 @@
       "gazette": "ΕΕ 5905 (13/11/2026), Αρ. 1981 · αιτήσεις: onek.org.cy",
       "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/0E3293CB65B51FCAC2258EAE0022924C/$file/5905%2013%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=16",
       "published": "13/11/2026",
-      "status": "open"
-    },
-    {
-      "id": "cut-2026-leit-nomika",
-      "title": "Λειτουργός Πανεπιστημίου (Νομικά Θέματα) (Πρώτου Διορισμού)",
-      "organisation": "Τεχνολογικό Πανεπιστήμιο Κύπρου",
-      "scale": "Α8-Α10-Α11 (συνδυασμένες)",
-      "category": "Α8–Α11",
-      "positions": "1",
-      "deadline": "11/12/2026",
-      "exam_status": "Pending",
-      "exam_date": "",
-      "tag": "ACTIVE",
-      "gazette": "ΕΕ 5905 (13/11/2026), Αρ. 1982 · αιτήσεις: jobs.cut.ac.cy",
-      "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/0E3293CB65B51FCAC2258EAE0022924C/$file/5905%2013%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=18",
-      "published": "13/11/2026",
-      "status": "open"
+      "status": "expired"
     },
     {
       "id": "ohs-2026-leit-ab-tech",
@@ -1353,10 +1353,26 @@
       "status": "expired"
     }
   ],
-  "count_exams": 4,
-  "count_exams_open": 4,
+  "count_exams": 5,
+  "count_exams_open": 5,
   "count_exams_expired": 0,
   "exams": [
+    {
+      "id": "edy-2027-katalogoi-theseon-eisdochis",
+      "title": "Κατάλογοι Θέσεων Εισδοχής 2027 — Έγκριση Βουλής (θέσεις για τις κυβερνητικές εξετάσεις)",
+      "organisation": "Επιτροπή Δημόσιας Υπηρεσίας / Βουλή των Αντιπροσώπων",
+      "scale": "Έως Α7 / Έως Α8 / Έως Α9 & Α11",
+      "category": "Α8–Α11",
+      "exam_date": "06/02, 06/03 & 10/04/2027",
+      "deadline": "",
+      "application_window": "Δεκέμβριος 2026",
+      "summary": "Η Βουλή ενέκρινε (03/12/2026) τους 6 καταλόγους θέσεων εισδοχής: Παραρτήματα Ι–ΙΙΙ (γενικές γραπτές εξετάσεις Ειδικής Επιτροπής για Α7 / Α8 / Α9 & Α11, Ιαν–Απρ 2027) και Παραρτήματα IV–VI (ειδική γραπτή εξέταση από Συμβουλευτικές Επιτροπές). Επιτυχία απαραίτητη για αιτήσεις στις θέσεις του 2027.",
+      "published": "07/12/2026",
+      "tag": "NEW",
+      "link": "https://www.psc.gov.cy/psc/psc.nsf/All/2C07B8503D50E357C2258EC6003839FA?OpenDocument",
+      "gazette": "ΕΕ Παράρτημα Τέταρτο, Μέρος ΙΙ, Αρ. 4161 (07/12/2026), Απόφαση Αρ. 4 · Ανακοίνωση ΕΔΥ 07/12/2026",
+      "status": "open"
+    },
     {
       "id": "ypan-2027-daktylografia-stenografia",
       "title": "Ετήσιο Πρόγραμμα Κυβερνητικών Εξετάσεων Δακτυλογραφίας και Στενογραφίας 2027",
