@@ -5,7 +5,7 @@ Live vacancy and exam listings for [sigrow.net/theseis](https://sigrow.net/these
 - Page: https://zizujr.github.io/sigrow-theseis/
 - JSON API: https://zizujr.github.io/sigrow-theseis/theseis.json
 
-Rebuilt on 07/12/2026 (Asia/Nicosia). Currently **84** vacancy posts and **5** exam announcements, each split into open (upcoming/active) and expired (within 6 months). The embed has two tabs: Θέσεις Εργασίας and Προκηρύξεις Εξετάσεων.
+Rebuilt on 10/12/2026 (Asia/Nicosia). Currently **85** vacancy posts and **5** exam announcements, each split into open (upcoming/active) and expired (within 6 months). The embed has two tabs: Θέσεις Εργασίας and Προκηρύξεις Εξετάσεων.
 
 ## Embed
 
