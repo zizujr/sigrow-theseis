@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generated_at": "2026-12-11T17:29:59+02:00",
-  "generated_at_display": "11/12/2026",
+  "generated_at": "2026-12-14T17:19:46+02:00",
+  "generated_at_display": "14/12/2026",
   "timezone": "Asia/Nicosia",
-  "source_run": "2026-12-11",
+  "source_run": "2026-12-14",
   "count": 88,
-  "count_open": 14,
-  "count_expired": 74,
+  "count_open": 11,
+  "count_expired": 77,
   "posts": [
     {
       "id": "agianapa-2026-lty-pm",
@@ -18,7 +18,7 @@
       "deadline": "29/12/2026",
       "exam_status": "Pending",
       "exam_date": "",
-      "tag": "NEW",
+      "tag": "ACTIVE",
       "gazette": "ΕΕ 5916 (11/12/2026), Αρ. 2130 — προθεσμία Τρίτη 29/12/2026 ώρα 12:00",
       "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/B8177C026DC21288C2258ECA00231933/$file/5916%2011%2012%202026%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=38",
       "published": "11/12/2026",
@@ -34,7 +34,7 @@
       "deadline": "08/01/2027",
       "exam_status": "Pending",
       "exam_date": "",
-      "tag": "NEW",
+      "tag": "ACTIVE",
       "gazette": "ΕΕ 5916 (11/12/2026), Αρ. 2125 — προθεσμία Παρασκευή 08/01/2027 ώρα 14:00",
       "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/B8177C026DC21288C2258ECA00231933/$file/5916%2011%2012%202026%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=33",
       "published": "11/12/2026",
@@ -50,7 +50,7 @@
       "deadline": "01/01/2027",
       "exam_status": "Pending",
       "exam_date": "",
-      "tag": "NEW",
+      "tag": "ACTIVE",
       "gazette": "ΕΕ 5916 (11/12/2026), Αρ. 2124 — προθεσμία Παρασκευή 01/01/2027 ώρα 14:30· ακύρωση προηγούμενης Αρ. 2084 με Αρ. 2128. Η προκήρυξη αναφέρει μόνο ετήσιο μισθό, όχι μισθολογική κλίμακα",
       "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/B8177C026DC21288C2258ECA00231933/$file/5916%2011%2012%202026%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=30",
       "published": "11/12/2026",
@@ -198,23 +198,7 @@
       "gazette": "ΕΕ 5906 (20/11/2026), Αρ. 2015 · αιτήσεις: a13.psc.gov.cy ή www.psc.gov.cy",
       "link": "https://www.psc.gov.cy/psc/psc.nsf/All/5104F039F8AABC49C2258EB50023E691/$file/%CE%A3%2C%20%CE%91%CE%9D%CE%A9%CE%A4%CE%95%CE%A1%CE%9F%CE%A5%20%CE%9B%CE%95%CE%99%CE%A4%CE%9F%CE%A5%CE%A1%CE%93%CE%9F%CE%A5%20%CE%93%CE%95%CE%A9%CE%A1%CE%93%CE%99%CE%9A%CE%A9%CE%9D%20%CE%95%CE%A1%CE%95%CE%A5%CE%9D%CE%A9%CE%9D%2C%20%CE%99%CE%9D%CE%A3%CE%A4.%20%CE%93%CE%95%CE%A9%CE%A1.%20%CE%95%CE%A1%CE%95%CE%A5%CE%9D%CE%A9%CE%9D.pdf?OpenElement",
       "published": "20/11/2026",
-      "status": "open"
-    },
-    {
-      "id": "psc-2026-dir-psy",
-      "title": "Διευθυντής Υπηρεσιών Ψυχικής Υγείας (Πρώτου Διορισμού και Προαγωγής)",
-      "organisation": "Υπηρεσίες Ψυχικής Υγείας (ΕΔΥ)",
-      "scale": "Πάγιος",
-      "category": "Άλλη",
-      "positions": "1",
-      "deadline": "11/12/2026",
-      "exam_status": "Pending",
-      "exam_date": "",
-      "tag": "ACTIVE",
-      "gazette": "ΕΕ 5906 (20/11/2026), Αρ. 2016 · αιτήσεις: www.psc.gov.cy ή www.gov.cy",
-      "link": "https://www.psc.gov.cy/psc/psc.nsf/All/A9ECB0637FDE9C5AC2258EB500241D38/$file/%CE%94%CE%99%CE%95%CE%A5%CE%98%CE%A5%CE%9D%CE%A4%CE%97%CE%A3%20%20%CE%A5%CE%A0%CE%97%CE%A1%CE%95%CE%A3%CE%99%CE%A9%CE%9D%20%CE%A8%CE%A5%CE%A7%CE%99%CE%9A%CE%97%CE%A3%20%CE%A5%CE%93%CE%95%CE%99%CE%91%CE%A3.pdf?OpenElement",
-      "published": "20/11/2026",
-      "status": "open"
+      "status": "expired"
     },
     {
       "id": "cut-2026-leit-nomika",
@@ -230,7 +214,23 @@
       "gazette": "ΕΕ 5905 (13/11/2026), Αρ. 1982 · αιτήσεις: jobs.cut.ac.cy",
       "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/All/0E3293CB65B51FCAC2258EAE0022924C/$file/5905%2013%2011%20%202026%20%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=18",
       "published": "13/11/2026",
-      "status": "open"
+      "status": "expired"
+    },
+    {
+      "id": "psc-2026-dir-psy",
+      "title": "Διευθυντής Υπηρεσιών Ψυχικής Υγείας (Πρώτου Διορισμού και Προαγωγής)",
+      "organisation": "Υπηρεσίες Ψυχικής Υγείας (ΕΔΥ)",
+      "scale": "Πάγιος",
+      "category": "Άλλη",
+      "positions": "1",
+      "deadline": "11/12/2026",
+      "exam_status": "Pending",
+      "exam_date": "",
+      "tag": "ACTIVE",
+      "gazette": "ΕΕ 5906 (20/11/2026), Αρ. 2016 · αιτήσεις: www.psc.gov.cy ή www.gov.cy",
+      "link": "https://www.psc.gov.cy/psc/psc.nsf/All/A9ECB0637FDE9C5AC2258EB500241D38/$file/%CE%94%CE%99%CE%95%CE%A5%CE%98%CE%A5%CE%9D%CE%A4%CE%97%CE%A3%20%20%CE%A5%CE%A0%CE%97%CE%A1%CE%95%CE%A3%CE%99%CE%A9%CE%9D%20%CE%A8%CE%A5%CE%A7%CE%99%CE%9A%CE%97%CE%A3%20%CE%A5%CE%93%CE%95%CE%99%CE%91%CE%A3.pdf?OpenElement",
+      "published": "20/11/2026",
+      "status": "expired"
     },
     {
       "id": "lefkosia-2026-tm-arch",
@@ -1346,7 +1346,7 @@
       "deadline": "14/09/2026",
       "exam_status": "Exam Confirmed — 16/01/2027",
       "exam_date": "16/01/2027",
-      "tag": "UPDATE",
+      "tag": "ACTIVE",
       "gazette": "Προκήρυξη 08/2026 στην ιστοσελίδα ΟΑΥ (gesy.org.cy) · Διεξαγωγή γραπτής: ΕΕ 5916 (11/12/2026), Αρ. 2159 — Σάββατο 16/01/2027, 09:00",
       "link": "https://www.gesy.org.cy/el-gr/announcementdef/prokiryxi-leitourgoi-082026-0.pdf",
       "published": "01/08/2026",
@@ -1432,7 +1432,7 @@
       "application_window": "",
       "summary": "Γραπτή εξέταση Σάββατο 16/01/2027, 09:00, στο Πανεπιστήμιο Frederick και στο Γυμνάσιο Παλλουριώτισσας. Τεστ ικανοτήτων πολλαπλής επιλογής: λεκτική ικανότητα Ελληνικά και Αγγλικά, αριθμητική ικανότητα, διοικητικές ικανότητες επιπέδου Λειτουργού. Οι επιτυχόντες καλούνται σε προφορική εξέταση. Αφορά την προκήρυξη ΕΕ 5881, Αρ. 1467 (07/08/2026).",
       "published": "11/12/2026",
-      "tag": "NEW",
+      "tag": "ACTIVE",
       "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/B8177C026DC21288C2258ECA00231933/$file/5916%2011%2012%202026%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=77",
       "gazette": "ΕΕ 5916 (11/12/2026), Αρ. 2159",
       "status": "open"
