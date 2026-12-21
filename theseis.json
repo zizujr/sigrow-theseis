@@ -1,12 +1,12 @@
 {
   "version": 1,
-  "generated_at": "2026-12-18T17:33:24+02:00",
-  "generated_at_display": "18/12/2026",
+  "generated_at": "2026-12-21T17:29:59+02:00",
+  "generated_at_display": "21/12/2026",
   "timezone": "Asia/Nicosia",
   "source_run": "2026-12-18",
   "count": 96,
-  "count_open": 18,
-  "count_expired": 78,
+  "count_open": 17,
+  "count_expired": 79,
   "posts": [
     {
       "id": "psc-2026-leit-epikoinonias-vouli",
@@ -265,22 +265,6 @@
       "status": "open"
     },
     {
-      "id": "police-2026-eidikoi",
-      "title": "Ειδικός Αστυνομικός (Πρώτου Διορισμού)",
-      "organisation": "Αστυνομία Κύπρου",
-      "scale": "Α2-Α5-Α7(ii) (συνδυασμένες κλίμακες)",
-      "category": "Άλλη",
-      "positions": "Δεν προσδιορίζεται αριθμός στην προκήρυξη",
-      "deadline": "18/12/2026",
-      "exam_status": "Exam Confirmed — 23/01/2027",
-      "exam_date": "23/01/2027",
-      "tag": "ACTIVE",
-      "gazette": "ΕΕ 5908 (27/11/2026), Αρ. 2045 — αιτήσεις 30/11/2026 09:00 έως 18/12/2026 14:00",
-      "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/6342EDB6472969BFC2258EBC0023D058/$file/5908%2027%2011%20%202026%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=3",
-      "published": "27/11/2026",
-      "status": "open"
-    },
-    {
       "id": "eoaa-2026-mpl",
       "title": "Μηχανικός Πληροφορικής (Πρώτου Διορισμού)",
       "organisation": "Επαρχιακός Οργανισμός Αυτοδιοίκησης Αμμοχώστου (ΕΟΑΑ)",
@@ -295,6 +279,22 @@
       "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/6342EDB6472969BFC2258EBC0023D058/$file/5908%2027%2011%20%202026%20KYRIO%20MEROS%20TMIMA%20A.pdf",
       "published": "27/11/2026",
       "status": "open"
+    },
+    {
+      "id": "police-2026-eidikoi",
+      "title": "Ειδικός Αστυνομικός (Πρώτου Διορισμού)",
+      "organisation": "Αστυνομία Κύπρου",
+      "scale": "Α2-Α5-Α7(ii) (συνδυασμένες κλίμακες)",
+      "category": "Άλλη",
+      "positions": "Δεν προσδιορίζεται αριθμός στην προκήρυξη",
+      "deadline": "18/12/2026",
+      "exam_status": "Exam Confirmed — 23/01/2027",
+      "exam_date": "23/01/2027",
+      "tag": "ACTIVE",
+      "gazette": "ΕΕ 5908 (27/11/2026), Αρ. 2045 — αιτήσεις 30/11/2026 09:00 έως 18/12/2026 14:00",
+      "link": "https://www.mof.gov.cy/mof/gpo/gazette.nsf/6342EDB6472969BFC2258EBC0023D058/$file/5908%2027%2011%20%202026%20KYRIO%20MEROS%20TMIMA%20A.pdf#page=3",
+      "published": "27/11/2026",
+      "status": "expired"
     },
     {
       "id": "ahk-2026-a10-tm",
